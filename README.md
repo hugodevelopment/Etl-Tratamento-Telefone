@@ -42,6 +42,9 @@ telefones_tratados.csv
   Arquivo    : data/telefones_tratados.csv
 ──────────────────────────────────────────
 ```
+**Arquivo CSV Pronto para uso:**
+
+<img width="772" height="840" alt="image" src="https://github.com/user-attachments/assets/edf07438-6355-4ecd-b01d-1eb6b59adb17" />
 
 ---
 
